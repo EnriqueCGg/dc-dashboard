@@ -1,0 +1,7 @@
+echo ".terraform/
+.venv/
+__pycache__/
+*.tfstate
+*.tfstate.backup
+.DS_Store
+.aws/" > .gitignore
